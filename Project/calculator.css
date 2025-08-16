@@ -1,0 +1,32 @@
+body{
+  display: flex;
+  /* justify-content: center; */
+  background-color: honeydew;
+  justify-content: center;
+  margin-top: 50px;
+}
+#calculator{
+  height: 430px;
+  width: 220px;
+  border: 1px solid rgb(191, 187, 187);
+  border-radius: 5px;
+  background-color: rgb(238, 215, 14);
+}
+#display{
+  margin: 20px 0 10px 25px;
+  /* border-radius: 5px; */
+  height: 20px;
+  background-color: lightpink;
+}
+.buton{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color:rgb(238, 215, 14) ;
+}
+.button{
+  width: 40px;
+  height: 40px;
+  margin: 10px;
+  background-color: hotpink;
+}
